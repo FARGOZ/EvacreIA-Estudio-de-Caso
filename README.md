@@ -9,9 +9,13 @@
 
 <p align="center"><a href="galeria/README.md">5 pantallazos</a> &nbsp; · &nbsp; <a href="arquitectura/README.md">6 diagramas</a> &nbsp; · &nbsp; <a href="decisiones.md">Decisiones técnicas</a> &nbsp; · &nbsp; <a href="validacion.md">Pruebas e investigación</a></p>
 
-## Desarrollo del proyecto
+## Autores
 
-[Farley Giovanni González Londoño](https://github.com/FARGOZ) figura como contribuidor del código revisado.
+| Autor | Rol |
+| --- | --- |
+| Hugo Fabian Pérez Bernal | Formulador del proyecto y asesor técnico |
+| Carlos Felipe Perea Martínez | Formulador del proyecto |
+| [Farley Giovanni Gonzalez Londoño](https://github.com/FARGOZ) | Formulador del proyecto y desarrollador del aplicativo |
 
 ## De Condición Física a Flexibilidad
 
